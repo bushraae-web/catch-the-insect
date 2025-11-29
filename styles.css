@@ -1,0 +1,38 @@
+/* Difficulty Buttons */
+.difficulty-buttons {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .difficulty-btn {
+    background-color: #fff;
+    color: #516dff;
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  
+  .difficulty-btn:hover {
+    opacity: 0.8;
+  }
+  
+  /* Restart Button */
+  .restart-btn {
+    margin-top: 15px;
+    display: none; /* hidden until score > 19 */
+  }
+  
+  /* Insect Wiggle Animation */
+  @keyframes wiggle {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    25% { transform: translate(-48%, -52%) rotate(5deg); }
+    50% { transform: translate(-50%, -50%) rotate(0deg); }
+    75% { transform: translate(-52%, -48%) rotate(-5deg); }
+    100% { transform: translate(-50%, -50%) rotate(0deg); }
+  }
+  
+  .insect {
+    animation: wiggle 1s infinite;
+  }
+  
